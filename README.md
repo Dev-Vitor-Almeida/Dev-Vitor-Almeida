@@ -2,7 +2,11 @@
 
 **`Desenvolvedor em formação`** **`Desenvolvedor FullStack`** 
 
-Me chamo Vitor Almeida. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Italo. Sou apaixonado por tecnologia e busco transformar meus conhecimentos em projetos práticos e evoluir cada vez mais como desenvolvedor.
+Me chamo Vitor Almeida e atualmente estou cursando Análise e Desenvolvimento de Sistemas no Centro Universitário Católico Ítalo Brasileiro (UniÍtalo).
+
+Sou apaixonado por tecnologia e gosto de entender como as coisas funcionam, explorar novas ferramentas e desenvolver soluções por meio da programação.
+
+Busco desenvolver minhas habilidades na área de tecnologia por meio dos estudos e da prática, transformando meus conhecimentos em projetos e buscando evoluir cada vez mais como desenvolvedor.
 
 ---
 
