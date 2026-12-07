@@ -46,11 +46,34 @@ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-origina
 />
 <img
 aling="left"
-alt="Java"
-title="Java"
+alt="Python"
+title="Python"
 width="40px"
 style="padding-ringht: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+<img 
+aling="left"
+alt="React"
+title="React"
+width="40px"
+style="padding-ringht: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"
+/>
+<img 
+aling="left"
+alt="Node.js"
+title="Node.js"
+width="40px"
+style="padding-ringht: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
+/>
+<img 
+aling="left"
+alt="Express"
+title="Express"
+width="40px"
+style="padding-ringht: 10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />
 <img 
 aling="left"
 alt="MySQL"
@@ -67,6 +90,7 @@ width="40px"
 style="padding-ringht: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
 />
+
 <br>
 <br>
 ---
